@@ -3,6 +3,7 @@ radio.onReceivedString(function (receivedString) {
         basic.showIcon(IconNames.Pitchfork)
         basic.pause(1000)
         inclinaison = input.rotation(Rotation.Pitch)
+        // Seuil à définir
         if ((0 as any) < (-160 as any)) {
             basic.showIcon(IconNames.Skull)
             radio.sendString("alerte")
